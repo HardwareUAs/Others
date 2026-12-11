@@ -14,6 +14,8 @@
 | [![LIS](https://img.shields.io/badge/LIS-6f42c1?style=for-the-badge&logo=circuitverse&logoColor=white)](./LISv1/) | <small>5.35–36 V</small> | <small>3.0 A</small> | <small>35.6 × 17.2 mm</small> | <small>MEMS micro-motion & vibration-triggered 5V sync buck switch, auto standby (Non-inductive)</small> |
 | [![LEDdriver](https://img.shields.io/badge/LEDdriver-6f42c1?style=for-the-badge&logo=circuitverse&logoColor=white)](./LEDdriver/) | <small>4.5–25 V</small> | <small>1.0 A</small> | <small>22.3 × 15.8 mm</small> | <small>Step-down constant-current LED driver (100–1000 mA) for IR arrays & floodlights (Inductive buck)</small> |
 | [![LEDdriverMINI](https://img.shields.io/badge/LEDdriverMINI-6f42c1?style=for-the-badge&logo=circuitverse&logoColor=white)](./LEDdriverMINI/) | <small>4.5–25 V</small> | <small>400 mA</small> | <small>14.9 × 11.5 mm</small> | <small>Ultra-compact step-down constant-current LED driver (10–400 mA) for illumination & indicators (Inductive buck)</small> |
+| [![NanoSD](https://img.shields.io/badge/NanoSD-6f42c1?style=for-the-badge&logo=circuitverse&logoColor=white)](./NanoSD/) | <small>3.3 V</small> | <small>SPI</small> | <small>22.5 × 14.8 mm</small> | <small>Compact external MicroSD carrier module with SPI interface and onboard supply filtering</small> |
+| [![UPS 5V](https://img.shields.io/badge/UPS%205V-6f42c1?style=for-the-badge&logo=circuitverse&logoColor=white)](./UPS%205V/) | <small>15–24 V / 3S</small> | <small>3.0 A (5V)</small> | <small>63.7 × 22.9 mm</small> | <small>Uninterruptible 5V power supply with 3S battery charging, automatic Power-Path, and MCU control</small> |
 
 ---
 
